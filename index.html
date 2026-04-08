@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Cloud Kubernetes Control Plane</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>MultiK8s</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#tech-stack">Tech Stack</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content fade-in">
+            <h1>Unified Multi-Cloud <br><span class="gradient-text">Kubernetes Control Plane</span></h1>
+            <p class="subtitle">Deploy once. Run anywhere. Seamless GitOps across all your clusters.</p>
+            <div class="hero-buttons">
+                <a href="#how-it-works" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#demo" class="btn btn-secondary">View Demo <i class="fa-solid fa-play"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about section">
+        <div class="container container-sm text-center fade-up">
+            <h2 class="section-title">The Challenge & Our Solution</h2>
+            <div class="about-grid">
+                <div class="glass-card mb-4 slide-left">
+                    <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3>The Problem</h3>
+                    <p>Managing multiple Kubernetes clusters across cloud providers (AWS, Azure, GCP) is complex, fragmented, and prone to configuration drift. Each cloud provider introduces unique infrastructure nuances that complicate uniform deployments.</p>
+                </div>
+                <div class="glass-card slide-right">
+                    <div class="card-icon"><i class="fa-solid fa-check-double rotate-icon"></i></div>
+                    <div class="icon-glow"></div>
+                    <h3 class="gradient-text">The Solution</h3>
+                    <p>A unified platform that abstracts cross-cloud differences. Utilize a centralized GitOps approach to effortlessly manage, deploy, and scale resources across any cloud provider through a single pane of glass.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features section dark-glass">
+        <div class="container fade-up">
+            <h2 class="section-title text-center">Platform Features</h2>
+            <div class="features-grid">
+                <div class="glass-card feature-card scale-in">
+                    <i class="fa-brands fa-aws cloud-logo"></i>
+                    <i class="fa-brands fa-google cloud-logo"></i>
+                    <i class="fa-brands fa-microsoft cloud-logo"></i>
+                    <h3>Multi-Cloud Support</h3>
+                    <p>Natively integrate with GKE, EKS, and AKS via a unified abstraction model.</p>
+                </div>
+                <div class="glass-card feature-card scale-in delay-1">
+                    <i class="fa-solid fa-code-merge brand-icon"></i>
+                    <h3>GitOps Integration</h3>
+                    <p>Powered by ArgoCD and Flux for declarative, continuous delivery directly from Git.</p>
+                </div>
+                <div class="glass-card feature-card scale-in delay-2">
+                    <i class="fa-solid fa-file-code brand-icon"></i>
+                    <h3>Single Manifest Deployment</h3>
+                    <p>Write standard Kubernetes manifests once, and consistently deploy everywhere.</p>
+                </div>
+                <div class="glass-card feature-card scale-in delay-3">
+                    <i class="fa-solid fa-layer-group brand-icon"></i>
+                    <h3>Infrastructure Abstraction</h3>
+                    <p>Hide underlying cloud complexities behind a universal, standardized API.</p>
+                </div>
+                <div class="glass-card feature-card scale-in delay-4">
+                    <i class="fa-solid fa-network-wired brand-icon"></i>
+                    <h3>Centralized Control Plane</h3>
+                    <p>Monitor cluster health, configs, and access controls from one unified hub.</p>
+                </div>
+                <div class="glass-card feature-card scale-in delay-5">
+                    <i class="fa-solid fa-chart-line brand-icon"></i>
+                    <h3>Scalable Architecture</h3>
+                    <p>Designed for reliability and enterprise scalability with zero-downtime rollouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="architecture" class="architecture section">
+        <div class="container text-center fade-up">
+            <h2 class="section-title">Architecture Overview</h2>
+            <div class="img-wrapper abstract-glow mb-5">
+                <img src="assets/architecture_diagram_1775628571452.png" alt="Architecture Diagram" class="responsive-img glass-img">
+            </div>
+            <div class="arch-components">
+                <div class="arch-item">
+                    <h4>Git Repository</h4>
+                    <p>The single source of truth for platform configuration and application manifests.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>GitOps Engine</h4>
+                    <p>Continuously reconciles the state of clusters against the desired state in Git.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>Control Plane Backend</h4>
+                    <p>The backend brain coordinating cross-cluster rollouts, IAM, and policy management.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>Cluster Agents</h4>
+                    <p>Lightweight, secure agents running locally in remote clusters reporting state.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works section dark-glass">
+        <div class="container fade-up">
+            <h2 class="section-title text-center">How It Works</h2>
+            <div class="steps-container">
+                <div class="step-line"></div>
+                <div class="step fade-right">
+                    <div class="step-num">1</div>
+                    <div class="step-content glass-card">
+                        <h3>Push Code to Git</h3>
+                        <p>Commit your generic Kubernetes manifests or Helm charts into your version control repository.</p>
+                    </div>
+                </div>
+                <div class="step fade-left delay-1">
+                    <div class="step-num">2</div>
+                    <div class="step-content glass-card">
+                        <h3>GitOps Sync Triggers</h3>
+                        <p>The platform spots the commit, validating configurations through a robust CI/CD pipeline immediately.</p>
+                    </div>
+                </div>
+                <div class="step fade-right delay-2">
+                    <div class="step-num">3</div>
+                    <div class="step-content glass-card">
+                        <h3>Control Plane Processing</h3>
+                        <p>Our intelligent engine mutates and injects provider-specific parameters as needed on the fly.</p>
+                    </div>
+                </div>
+                <div class="step fade-left delay-3">
+                    <div class="step-num">4</div>
+                    <div class="step-content glass-card">
+                        <h3>Immediate Deployment</h3>
+                        <p>Changes are securely rolled out dynamically to all targeted AWS, Azure, and GCP clusters securely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-stack" class="tech-stack section text-center">
+        <div class="container fade-up">
+            <h2 class="section-title">Built On Modern Technologies</h2>
+            <div class="tech-icons">
+                <div class="tech-item floating"><i class="fa-solid fa-dharmachakra"></i><span>Kubernetes</span></div>
+                <div class="tech-item floating delay-1"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+                <div class="tech-item floating delay-2"><i class="fa-solid fa-infinity"></i><span>ArgoCD / Flux</span></div>
+                <div class="tech-item floating delay-3"><i class="fa-brands fa-aws"></i><span>AWS EKS</span></div>
+                <div class="tech-item floating delay-4"><i class="fa-brands fa-microsoft"></i><span>Azure AKS</span></div>
+                <div class="tech-item floating delay-5"><i class="fa-brands fa-google"></i><span>GCP GKE</span></div>
+                <div class="tech-item floating delay-6"><i class="fa-solid fa-layer-group"></i><span>Terraform</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="demo section dark-glass text-center">
+        <div class="container fade-up">
+            <h2 class="section-title">See It In Action</h2>
+            <p class="subtitle mb-5 text-muted">A fully observable, intuitive interface to manage global workloads.</p>
+            <div class="demo-wrapper abstract-glow">
+                <img src="assets/demo_dashboard_1775628593204.png" alt="Platform Demo UI" class="responsive-img glass-img">
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer fade-up">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3><i class="fa-solid fa-cloud-arrow-up"></i> MultiK8s</h3>
+                <p>Building the future of distributed multi-cloud orchestration and seamless Kubernetes management.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>hello@multik8s.io</p>
+                <form class="contact-form glass-card">
+                    <input type="email" placeholder="Join our newsletter" required>
+                    <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 MultiK8s Control Plane Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
